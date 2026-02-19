@@ -1,0 +1,180 @@
+$accent: #ff4d00;
+
+.header {
+  width: 100%;
+  background: #0d0d0d;
+  color: #fff;
+  padding: 24px 24px 20px;
+  position: sticky;
+  top: 0;
+}
+
+.inner {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+// ── Top row ──────────────────────────────────────
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  color: #fff;
+  margin: 0;
+  text-transform: lowercase;
+  flex-shrink: 0;
+}
+
+// ── Summary bar ───────────────────────────────────
+.summaryBar {
+  display: flex;
+  align-items: center;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 20px;
+  gap: 3px;
+
+  &:first-child {
+    padding-left: 0;
+  }
+
+  &:last-child {
+    padding-right: 0;
+  }
+}
+
+.highlight .value {
+  color: $accent;
+}
+
+.value {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  line-height: 1;
+  color: #fff;
+}
+
+.label {
+  font-size: 0.6rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #555;
+  white-space: nowrap;
+}
+
+.divider {
+  width: 1px;
+  height: 32px;
+  background: #222;
+  flex-shrink: 0;
+}
+
+// ── Controls row ──────────────────────────────────
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding-top: 4px;
+  border-top: 1px solid #1e1e1e;
+}
+
+.controlGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.controlLabel {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #555;
+  white-space: nowrap;
+}
+
+.daysInput {
+  width: 56px;
+  padding: 6px 10px;
+  border: 1.5px solid #2a2a2a;
+  border-radius: 6px;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #fff;
+  outline: none;
+  transition: border-color 0.15s;
+
+  &:focus {
+    border-color: $accent;
+  }
+}
+
+.dateInput {
+  padding: 6px 12px;
+  border: 1.5px solid #2a2a2a;
+  border-radius: 6px;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #fff;
+  outline: none;
+  transition: border-color 0.15s;
+  color-scheme: dark;
+
+  &:focus {
+    border-color: $accent;
+  }
+}
+
+.themeToggle {
+  background: none;
+  border: 1.5px solid #2a2a2a;
+  border-radius: 6px;
+  color: #888;
+  font-size: 0.9rem;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+  line-height: 1;
+
+  &:hover {
+    border-color: #888;
+    color: #fff;
+  }
+}
+
+// ── Responsive ────────────────────────────────────
+@media (max-width: 540px) {
+  .stat {
+    padding: 0 12px;
+  }
+
+  .value {
+    font-size: 1.1rem;
+  }
+
+  .controls {
+    gap: 14px;
+  }
+}

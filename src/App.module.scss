@@ -1,0 +1,42 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--page-bg);
+  padding-bottom: 80px;
+
+  // Light mode CSS variables
+  --page-bg: #f5f3ef;
+  --card-bg: #fff;
+  --card-border: #e8e4de;
+  --card-border-active: #0d0d0d;
+  --text-primary: #0d0d0d;
+  --chip-bg: #f0ede8;
+  --input-bg: #fff;
+  --input-border: #d0cdc8;
+  --placeholder: #c0bbb4;
+  --add-btn-bg: #0d0d0d;
+
+  &.dark {
+    --page-bg: #111;
+    --card-bg: #1c1c1c;
+    --card-border: #2a2a2a;
+    --card-border-active: #444;
+    --text-primary: #e0e0e0;
+    --chip-bg: #2a2a2a;
+    --input-bg: #1c1c1c;
+    --input-border: #333;
+    --placeholder: #444;
+    --add-btn-bg: #2a2a2a;
+  }
+}
+
+.main {
+  width: 100%;
+  max-width: 720px;
+  padding: 20px 24px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

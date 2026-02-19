@@ -1,0 +1,151 @@
+$accent: #ff4d00;
+
+.card {
+  background: var(--card-bg);
+  border: 2px solid var(--card-border);
+  border-radius: 12px;
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.15s;
+
+  &.hasData {
+    border-color: var(--card-border-active);
+  }
+
+  &.isToday {
+    border-color: $accent;
+  }
+
+  &.isFuture {
+    opacity: 0.4;
+    pointer-events: none;
+  }
+}
+
+// ── Header row ────────────────────────────────────
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dateLabel {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.todayBadge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 7px;
+  background: $accent;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-radius: 20px;
+  vertical-align: middle;
+}
+
+.dayTotal {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: $accent;
+}
+
+// ── Sessions ──────────────────────────────────────
+.sessionList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px 4px 12px;
+  background: var(--chip-bg);
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  line-height: 1;
+  color: #aaa;
+  cursor: pointer;
+  padding: 0 2px;
+  display: flex;
+  align-items: center;
+  transition: color 0.1s;
+
+  &:hover {
+    color: $accent;
+  }
+}
+
+// ── Add session row ───────────────────────────────
+.addRow {
+  display: flex;
+  gap: 8px;
+}
+
+.input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1.5px solid var(--input-border);
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  background: var(--input-bg);
+  outline: none;
+  transition: border-color 0.15s;
+
+  &::placeholder {
+    color: var(--placeholder);
+    font-size: 0.78rem;
+  }
+
+  &:focus {
+    border-color: var(--text-primary);
+  }
+
+  &.error {
+    border-color: $accent;
+  }
+}
+
+.addBtn {
+  padding: 8px 16px;
+  background: var(--add-btn-bg);
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+
+  &:hover {
+    background: $accent;
+  }
+}
+
+.inputError {
+  margin: 0;
+  font-size: 0.72rem;
+  color: $accent;
+  font-weight: 600;
+}
