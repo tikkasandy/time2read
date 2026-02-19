@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/time2read/static/css/main.1601b8b1.css",
+    "main.js": "/time2read/static/js/main.c29ffdb4.js",
+    "static/js/453.372fb067.chunk.js": "/time2read/static/js/453.372fb067.chunk.js",
+    "index.html": "/time2read/index.html",
+    "main.1601b8b1.css.map": "/time2read/static/css/main.1601b8b1.css.map",
+    "main.c29ffdb4.js.map": "/time2read/static/js/main.c29ffdb4.js.map",
+    "453.372fb067.chunk.js.map": "/time2read/static/js/453.372fb067.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1601b8b1.css",
+    "static/js/main.c29ffdb4.js"
+  ]
+}
